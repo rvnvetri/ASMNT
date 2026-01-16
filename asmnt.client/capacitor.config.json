@@ -1,0 +1,9 @@
+{
+  "appId": "smc.assessment.com",
+  "appName": "smcapp",
+  "webDir": "dist",
+  "server": {
+    "cleartext": false
+  },
+  "bundledWebRuntime": false
+}
